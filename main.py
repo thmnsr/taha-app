@@ -71,4 +71,4 @@ def main(page: ft.Page):
         list_col
     )
     refresh()
-ft.app(main)
+ft.run(main)
